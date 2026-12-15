@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv312/
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# ChromaDB
+database/chroma_db/
+
+# Uploaded PDFs
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
